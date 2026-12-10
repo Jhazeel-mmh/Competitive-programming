@@ -23,7 +23,7 @@ My solutions to competitive programming problems, written in C++. There are more
 - **Two pointers** and sliding windows (*Apartments*, *Playlist*, *Diamond Collector*)
 - **Prefix sums and difference arrays** in 1D and 2D (range additions, range XOR, rectangle sums), and subarray sums modulo k (*Forest Queries*, *Subarray Divisibility*, *Subsequences Summing to Seven*)
 - **Dynamic programming** (*Coin Combinations I & II*, *Minimizing Coins*, *Dice Combinations*, *Frog 1*)
-- **Graphs:** BFS and DFS on grids and graphs (*Counting Rooms*, *Message Route*), connected components with DSU (*Road Construction*)
+- **Graphs:** BFS on grids and graphs (*Counting Rooms*, *Message Route*), connected components with DSU (*Road Construction*)
 - **Range queries:** segment trees (*Dynamic Range Minimum Queries*)
 - **Number theory:** sieve of Eratosthenes, modular arithmetic, congruences
 - **Data structures:** stacks, queues, `set` and `multiset`, monotonic stacks (*Nearest Smaller Values*)
